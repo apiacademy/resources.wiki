@@ -106,7 +106,8 @@ The Elements of User Experience (Garret) - this is a small book and good intro t
 Steve Krug’s ‘Don’t Make Me Think’
 
 
-** Culture Reading
+## Culture Reading
+
 Here is a list of the references I use in my talks on crafting and managing culture in an IT organization (@mamund)
 
  * [The Influence of Organizational Structure On Software Quality: An Empirical Case Study](http://research.microsoft.com/apps/pubs/default.aspx?id=70535), Nagappan, et al (2009)
