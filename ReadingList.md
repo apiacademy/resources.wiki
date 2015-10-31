@@ -85,3 +85,20 @@ This is a great presentation by Leonard Richardson on how hypermedia can help cr
 Designing Hypermedia APIs(2012-2014), Klabnik
 
 Steve Klabnik is a great resource for down-to-earth, no-nonsense advice on what it takes to actually implement running code that uses hypermedia. He started this kind of "living book" covering hypermedia back in 2012 and continues to add to it now and again. If you’re looking for a complete story, cover-to-cover, this is probably not a good resource for you. However, if you want to keep a eye on the ever-growing body of knowledge on what it is like to actually build and maintain these types of systems, Klabnik’s Designing Hypermedia APIs is a great addition to your regular reading. I keep this material handy and always look forward to his periodic updates.
+
+For Micro Services you should be reading:
+Building Microservices (Sam Newman)
+Martin Fowler's blog articles (http://martinfowler.com/articles/microservices.html)
+a Domain Driven Design (DDD) book.  The Eric Evans book 'Domain Driven Design' is the one that everyone reads because he invented it, but Irakli may have some recommendations for DDD books that are easier to read.
+ 
+For books related to business of APIs and API Strategy I recommend:
+APIs: A Strategy Guide (maybe getting a bit dated, but still relevant)
+Business Model Generation
+Innovator's Solution (Christensen)
+Lean Enterprise
+ 
+For design I recommend:
+The Design of Everyday Things 2nd Edition (D. Norman)
+Universal Principles of Design
+The Elements of User Experience (Garret) - this is a small book and good intro to the UX space
+ 
